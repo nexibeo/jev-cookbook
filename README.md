@@ -148,6 +148,7 @@ docs/case-study-templatesgrokbot.md
 - [TypeSafe docs](https://docs.typesafe.ai/introduction) and [Jev 1.13 known weak spots](https://docs.typesafe.ai/model-jaggedness/jev-1.13)
 - [OpenRouter model page](https://openrouter.ai/typesafe/jev-1.13) and [Decisions API reference](https://openrouter.ai/docs/api/api-reference/alphadecisions/submit-a-decisions-questions-and-answers-request)
 - [Browser Use's Jev Ultrafast](https://github.com/browser-use/jev-ultrafast), the reference browser agent
+- [Jev Guide (jevguide.top)](https://jevguide.top/en/) - Independent bilingual tutorials for Jev: OpenRouter API-key setup, official-vs-OpenRouter channel comparison, and runnable cases.
 
 ## Credits
 
